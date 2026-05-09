@@ -1,0 +1,136 @@
+@media (min-width: 320px) and (max-width: 600px) {
+    .root > * {
+        padding-inline: 25px;
+    }
+
+    .large-screen-header > ul, .large-screen-header > .buttons-container {
+        display: none;
+    }
+    
+    .hamburger-menu {
+        display: block; 
+    }
+
+    .hero-section > img:first-child {
+        bottom: 40vh;
+        left: 6vw;
+    }
+
+    #hero-house-img {
+        height: 65%;
+        width: 100%;
+    }
+    
+    .find-home-button {
+        padding: 10px 20px;
+    }
+
+    .services-section {
+        height: fit-content;
+    }
+    
+    .services-section > div:first-child {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .recommendations-section {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container form {
+        flex-direction: column;
+        padding: 20px;
+        height: fit-content;
+        border-top-right-radius: 0;
+    }
+
+    .form-container .tabs-container {
+        width: 100%;
+    }
+
+    .form-container .tabs-container > * {
+        flex: 1;
+        white-space: nowrap;
+    }
+
+    .form-container form > * {
+        padding-block: 8px;
+        border-right: none;
+        width: 100%;
+    }
+
+    .form-container form > button:last-child {
+        border-radius: 10px;
+    }
+
+    .contact-us-section {
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 50px;
+        padding-block: 50px;
+        height: fit-content;
+    }
+
+    .contact-us-section__form-container {
+        height: fit-content;
+        padding-block: 40px;
+    }
+
+    .attributes-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .attributes-container div svg {
+        width: 40px;
+        height: 40px;
+    }
+
+    .copyright-text, .creator-tag {
+        font-size: 0.8rem;
+    }
+
+}
+
+
+@media (min-width: 601px) and (max-width: 810px) {
+    .root > * {
+        padding-inline: 30px;
+    }
+
+    .large-screen-header > ul, .large-screen-header > .buttons-container {
+        display: none;
+    }
+    
+    .hamburger-menu {
+        display: block; 
+    }
+
+    #hero-house-img {
+        height: 80%;
+        width: 100%;
+    }
+
+    .services-section {
+        height: fit-content;
+    }
+
+    .services-section > div:first-child {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .service {
+        width: 80vw;
+    }
+
+    .recommendations-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-us-section {
+        justify-content: space-between;
+    }
+
+    .contact-us-section__text-container > div:first-child p {
+        font-size: 1.5rem;
+    }
+}

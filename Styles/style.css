@@ -1,0 +1,1243 @@
+:root {
+    --light-green-color: #00985B;
+    --dark-green-color: #00492C;
+    --poppins-font: 'Poppins', sans-serif;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--poppins-font);
+}
+
+
+body {
+    background-color: rgb(202, 238, 213);
+}
+
+
+button {
+    cursor: pointer;
+}
+
+
+a {
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+
+.root {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+
+.root > * {
+    padding-inline: 45px;
+}
+
+
+.large-screen-header {
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99999;
+    height: fit-content;
+    padding-block: 13px;
+    transition: all 250ms ease;
+}
+
+
+.large-screen-header.scrolled {
+    background-color: var(--dark-green-color);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.company-details-container, ul, .buttons-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+.company-details-container img {
+    height: 30px;
+}
+
+
+.company-name {
+    font-weight: 700;
+    font-size: clamp(1.1rem, 5vw, 1.5rem);
+    color: white;
+}
+
+
+ul li {
+    list-style-type: none;
+}
+
+
+ul li a {
+    color: white;
+    font-size: 1.1rem;
+    position: relative;
+}
+
+
+ul li a::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    right: 50%;
+    height: 1.5px;
+    border-radius: 2px;
+    background-color: white;
+    transition: all 250ms ease;
+}
+
+
+ul li:hover > a:not(#active)::after {
+    left: 0;
+    right: 0;
+}
+
+
+a#active {
+    font-weight: 600;
+}
+
+
+.signup-bttn, .signin-bttn {
+    border-radius: 3px;
+    padding: 10px 25px;
+    transition: all 200ms ease;
+}
+
+
+.signup-bttn {
+    color: white;
+    border: 1.5px solid white;
+    background-color: transparent;
+}
+
+
+.signin-bttn {
+    color: black;
+    background-color: white;
+    border: 1.5px solid transparent;
+}
+
+
+.signup-bttn:hover {
+    color: black;
+    background-color: white;
+    border: 1.5px solid transparent;
+
+}
+
+
+.signin-bttn:hover {
+    color: white;
+    background-color: transparent;
+    border: 1.5px solid white;
+}
+
+
+.hamburger-menu {
+    background-color: transparent;
+    border: none; 
+}
+
+
+.hamburger-menu, .menu {
+    display: none;
+}
+
+
+.hamburger-menu svg {
+    color: white;
+    width: 28px;
+    height: 28px;
+}
+
+
+.menu {
+    background-color: white;
+    color: #000;
+    width: 80%;
+    height: 70vh;
+    padding-inline: 30px;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+    position: fixed;
+    top: 10px;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.menu > div:first-child {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.menu > div:first-child button {
+    background-color: transparent;
+    border: none;
+}
+
+.menu > div:first-child button svg {
+    width: 25px;
+    height: 25px;
+}
+
+.menu ul {
+    width: 100%;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+}
+
+.menu ul li a {
+    color: #000;
+}
+
+.menu ul li a#active {
+    color: var(--light-green-color);
+}
+
+.menu .buttons-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.menu .signup-bttn {
+    color: var(--light-green-color);
+    border: 1.5px solid var(--light-green-color);
+    background-color: transparent;
+    transition: all 160ms ease;
+}
+
+.menu .signup-bttn:hover {
+    color: white;
+    border-color: var(--light-green-color);
+    background-color: var(--light-green-color);
+}
+
+.menu .signin-bttn {
+    color: white;
+    border: 1.5px solid var(--light-green-color);
+    background-color: var(--light-green-color);
+    transition: all 160ms ease;
+}
+
+.menu .signin-bttn:hover {
+    color: var(--light-green-color);
+    background-color: white;
+    border-color: var(--light-green-color);
+}
+
+
+.hero-section {
+    width: 100%;
+    height: 100dvh;
+    background-image: linear-gradient(to bottom right, var(--light-green-color) 10%, var(--dark-green-color));
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 20px;
+    position: relative;
+}
+
+
+.hero-section > img:first-child {
+    position: absolute;
+    bottom: 0;
+    left: 5px;
+    z-index: 1;
+}
+
+
+#hero-house-img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 100%;
+}
+
+
+.hero-details {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero-details h2 {
+    color: white;
+    font-size: clamp(1.7rem, 5vw + 1rem, 2.5rem);
+}
+
+
+.hero-details p {
+    color: white;
+    font-size: clamp(0.7rem, 4vw, 0.9rem);
+}
+
+
+.hero-details > div:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+
+.find-home-button {
+    width: fit-content;
+    padding: 15px 35px;
+    color: white;
+    background-color: transparent;
+    border: 1.5px solid white;
+    border-radius: 1px;
+    position: relative;
+}
+
+
+.hero-details #button-text {
+    position: relative;
+    z-index: 99;
+    color: var(--light-green-color);
+}
+
+
+.find-home-button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: white;
+    border: 1.5px solid white;
+    z-index: 1;
+    transition: all 200ms linear;
+}
+
+
+.find-home-button:hover::after {
+    right: 100%;
+    border-color: transparent;
+    left: -1.5px; 
+}
+
+
+.find-home-button:hover > #button-text {
+    color: white;
+}
+
+
+.hero-details > div button:last-child {
+    color: white;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    text-align: center;
+    background-color: transparent;
+    border: none;
+    animation: slideTopToBottom 1s linear infinite;
+}
+
+
+@keyframes slideTopToBottom {
+    0% {
+        transform: translateY(-5px);
+    }
+    
+    50% {
+        transform: translateY(3px);
+    }
+
+    100% {
+        transform: translateY(-5px);
+    }
+}
+
+
+.services-section {
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.services-section > div:first-child {
+    
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 40px;
+    column-gap: 15px;
+}
+
+
+.services-section .text-container {
+    grid-column: 1/-1;
+    height: fit-content;
+    align-self: end;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.text-container h2 {
+    font-size: clamp(2.1rem, 6vw, 3rem);
+    color: var(--light-green-color);
+}
+
+
+.text-container p {
+    font-size: 1rem;
+}
+
+
+.service {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    background-image: linear-gradient(to bottom right, var(--light-green-color), var(--dark-green-color) 90%);
+    border: none;
+    border-radius: 6px;
+    padding-inline: 20px;
+    height: 320px;
+    text-align: center;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+
+.service::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 0;
+    background-color: white;
+    transition: all 250ms linear;
+}
+
+
+.service:hover::before {
+    height: 100%;
+    background-color: white;
+    border-radius: 6px;
+}
+
+
+.service:hover > * {
+    position: relative;
+    z-index: 10;
+}
+
+
+.service-title {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+
+.service:hover > .service-title {
+    color: var(--light-green-color);
+}
+
+
+.about-service {
+    font-size: 0.9rem;
+    color: white;
+}
+
+
+.service:hover > .about-service {
+    color: black;
+}
+
+
+.find-dream-home-section {
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url("/Assets/green-interior-modern-interior-living-room-style-with-soft-sofa-green-wall-3d-rendering\ 1.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.find-dream-home-section > div:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+
+.find-dream-home-section h2 {
+    color: white;
+    font-size: clamp(2.5rem, 5vw + 1rem, 4rem);
+    text-shadow: 5px 5px 8px rgba(0, 0, 0, 0.5);
+}
+
+
+.find-dream-home-section .text-container p {
+    color: white;
+    font-size: 1rem;
+}
+
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0;
+    width: min(900px, 100%);
+}
+
+
+.form-container .tabs-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+
+.form-container .tabs-container .tab {
+    background-color: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(5px);
+    border: none;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    padding: 10px 25px;
+    font-size: clamp(0.9rem, 4vw, 1.1rem);
+    font-weight: 600;
+    transition: all 120ms ease;
+}
+
+
+.tabs-container .tab.active {
+    color: var(--light-green-color);
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+
+.tabs-container .tab:not(#active):hover {
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+
+.form-container form {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    height: 65px;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: var(--light-green-color);
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+.form-container form > * {
+    height: 100%;
+    border-right: 3px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+.form-container form > div:nth-child(-n + 2) {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.form-container form > div:nth-child(3) {
+    flex: 2;
+}
+
+
+.form-container form > div:last-child {
+    flex: 0.5;
+}
+
+
+.home-type {
+    border-bottom-left-radius: 10px;
+}
+
+
+.drop-down-trigger {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding-inline: 12px;
+}
+
+
+.drop-down-trigger svg {
+    width: 1.4rem;
+    height: 1.4rem;
+}
+
+
+#typeLabel, #priceLabel {
+    flex: 1;
+    white-space: nowrap;
+    color: #555;
+    font-size: clamp(0.7rem, 2vw, 0.95rem);
+}
+
+
+.drop-down-trigger > p:last-child {
+    font-size: 1rem;
+    animation: slide 1s linear infinite;
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateY(-3px) rotate(90deg);
+    }
+    
+    50% {
+        transform: translateY(1px) rotate(90deg);
+    }
+
+    100% {
+        transform: translateY(-3px) rotate(90deg);
+    }
+}
+
+
+.dropdown-field {
+    position: relative;
+}
+
+
+.dropdown-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 15px;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    min-width: 220px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 36px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+    overflow: hidden;
+    animation: dropIn 0.18s ease;
+}
+
+
+.dropdown-field.open .dropdown-menu {
+    display: flex;
+}
+
+
+@keyframes dropIn {
+    from { opacity: 0; transform: translateY(-8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+.dropdown-menu .menu-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: 0.08rem;
+    padding-inline: 4px;
+}
+
+
+.dropdown-menu .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding-block: 5px;
+    font-size: 0.92rem;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.12s ease;
+}
+
+
+.dropdown-menu .menu-item:hover {
+    background: #f0faf5;
+    color: var(--light-green-color);
+}
+
+
+.dropdown-menu .menu-item.selected {
+    color: var(--light-green-color);
+    font-weight: 600;
+}
+
+
+.dropdown-menu .menu-item i {
+    width: 16px;
+    color: var(--light-green-color);
+    font-size: 0.9rem;
+}
+
+
+.dropdown-menu hr {
+    border: none;
+    border-top: 1px solid #f0f0f0;
+    margin: 4px 0;
+}
+
+
+
+
+.search-box-container input {
+    height: 100%;
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    font-size: clamp(0.8rem, 4vw, 1rem);
+    background-color: transparent;
+}
+
+
+.form-container form > button:last-child {
+    background-color: var(--light-green-color);
+    border: none;
+    padding: 10px 25px;
+    color: white;
+    font-size: clamp(0.9rem, 4vw, 1.2rem);
+    font-weight: 700;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+
+.recommendations-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto 1fr 1fr;
+    width: 100%; 
+    column-gap: 20px;
+    row-gap: 50px;
+}
+
+
+.recommendations-section, .text-container {
+    grid-column: 1/-1;
+    text-align: center;
+}
+
+
+.house-card {
+    position: relative;
+    min-height: 340px;
+    cursor: pointer;
+    border-radius: 12px;
+    box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.4);
+}
+
+
+.house-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.249);
+    border-radius: 12px;
+    z-index: 99;
+    transition: all 300ms ease;
+}
+
+
+.house-card img {
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+    transition: all 300ms ease;
+}
+
+
+.house-details {
+    position: absolute;
+    inset: 0;
+    z-index: 100;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden; 
+}
+
+
+.house-details > * {
+    position: relative;
+    left: 0;
+    right: 0;
+    transition: all 300ms ease; 
+}
+
+
+.house-card:hover .house-details .price-container {
+    left: 100%;
+    opacity: 0;
+}
+
+
+.house-card:hover .house-details .details-wrapper {
+    left: -100%;
+    opacity: 0;
+}
+
+
+.house-card:hover::before {
+    opacity: 0;
+}
+
+
+.house-card:hover > img:first-child {
+    filter: brightness(1.2);
+    transform: scale(1.1);
+}
+
+
+.price-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.house-details .price {
+    font-weight: 700;
+    font-size: 1rem;
+    color: white;   
+    background-color:rgb(10, 188, 63);
+    text-align: right;
+    padding: 8px 12px; 
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+
+.details-wrapper {
+    padding-inline: 20px;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.house-details .name, .house-details .type {
+    font-size: 0.93rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+
+
+.house-features-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly ;
+    align-items: flex-start;
+    width: 100%;
+    height: 100vh;
+}
+
+
+.house-features-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.house-features-header h2 {
+    color: var(--light-green-color);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+
+.house-features-header button {
+    padding: 10px 30px;
+    border: none;
+    background-color: var(--light-green-color);
+    color: white;
+    font-size: 1rem;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+
+.house-features-header button span {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+
+.swiper {
+    flex: 0.7;
+    width: 100%;
+    height: 420px;
+}
+
+
+.swiper-slide {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.4);
+    border-radius: 20px;
+}
+
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+.swiper-slide .room-details-container {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+    cursor: pointer;
+    opacity: 0;
+    transition: all 250ms ease;
+}
+
+
+.swiper-slide:hover .room-details-container {
+    opacity: 1;
+}
+
+
+.room-details p {
+    text-align: center;
+}
+
+
+.room-details > p:first-child {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+.room-details .about-room {
+    font-size: 0.9rem;
+}
+
+
+.room-details .price {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+.room-details-container button {
+    border: 2px solid transparent;
+    color: white;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    background-color: var(--light-green-color);
+    padding: 8px 20px;
+    transition: all 250ms ease;
+}
+
+
+.room-details-container button:hover {
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+
+.swiper .swiper-button-prev, .swiper .swiper-button-next{
+    color: white;
+    background-color: var(--light-green-color);
+    padding: 8px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+
+.swiper .swiper-pagination-bullet-active {
+    background-color: #fff;
+}
+
+
+.contact-us-section {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url("/Assets/image\ 20.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    object-fit: cover;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    align-content: center;
+    column-gap: 15px;
+}
+
+
+.contact-us-section__text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    color: white;
+}
+
+
+.contact-us-section__text-container > div:first-child p {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+
+.contact-details-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;    
+    gap: 10px;
+}
+
+
+.contact-details-container > p:first-child {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+
+.contact-details-container > div {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    font-size: clamp(0.8rem, 4vw, 1rem);
+}
+
+
+.socials-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.socials-container a svg {
+    vertical-align: middle;
+    fill: currentColor;
+    color: white;
+    width: clamp(20px, 6vw, 25px);
+    height: clamp(20px, 6vw, 25px);
+    transition: all 150ms
+}
+
+
+.socials-container a:hover svg {
+    color: var(--light-green-color);
+}
+
+
+.contact-us-section__form-container {
+    background-color: #fff;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+
+.contact-us-section__form-container form {
+    height: 80%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+
+.contact-us-section__form-container form p {
+    font-size: 1.8rem;
+    color: var(--light-green-color);
+    font-weight: 700;
+    text-align: center;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+
+.contact-us-section__form-container form input {
+    outline: none;
+    border: none;
+    border-bottom: 2px solid var(--light-green-color);
+    padding-block: 10px;
+    padding-left: 16px;
+}
+
+
+.contact-us-section__form-container form input::placeholder {
+    color: var(--light-green-color);
+}
+
+
+.contact-us-section__form-container form button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    background-color: var(--light-green-color);
+    color: white;
+    font-size: 1rem;
+}
+
+
+footer {
+    width: 100%;
+    padding-block: 50px;
+    background-color: #000;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.attributes-container {
+    width: 90%;
+    margin: 0 auto;
+    padding-block: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.attributes-container div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+.attributes-container div p {
+    font-size: clamp(0.95rem, 4vw, 1.2rem);
+    font-weight: 700;
+    color: var(--light-green-color);
+}
+
+
+.attributes-container div svg {
+    color: var(--light-green-color);
+    width: 50px;
+    height: 50px;
+}
+
+
+.copyright-text {
+    width: 100%;
+    text-align: center;
+}
+
+
+.creator-tag {
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 2px solid var(--light-green-color);
+}

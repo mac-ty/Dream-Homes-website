@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream Homes</title>
+
+    <!-- Fonts Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Icons Imports -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <!-- CSS Imports -->
+    <link rel="stylesheet" href="/Styles/style.css">
+    <link rel="stylesheet" href="/Styles/media-queries.css">
+    
+    <!-- Image Slider Imports -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    
+</head>
+<body>
+    <div class="root">
+        <header class="large-screen-header">
+            <div class="company-details-container">
+                <img src="/Assets/Group 1.png">
+                <p class="company-name">Dream Homes</p>
+            </div>
+            <ul>
+                <li><a href="#" id="active">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="buttons-container">
+                <button class="signup-bttn">Sign Up</button>
+                <button class="signin-bttn">Sign In</button>
+            </div>
+            <button class="hamburger-menu" onclick="openSideBar()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">menu-line</title><g fill="none"><path d="m12.593 23.258l-.011.002l-.071.035l-.02.004l-.014-.004l-.071-.035q-.016-.005-.024.005l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.017-.018m.265-.113l-.013.002l-.185.093l-.01.01l-.003.011l.018.43l.005.012l.008.007l.201.093q.019.005.029-.008l.004-.014l-.034-.614q-.005-.018-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.004-.011l.017-.43l-.003-.012l-.01-.01z"/><path fill="currentColor" d="M20 18a1 1 0 0 1 .117 1.993L20 20H4a1 1 0 0 1-.117-1.993L4 18zm0-7a1 1 0 1 1 0 2H4a1 1 0 1 1 0-2zm0-7a1 1 0 1 1 0 2H4a1 1 0 0 1 0-2z"/></g></svg>
+            </button>
+            <div class="menu">
+                <div>
+                    <button onclick="closeSideBar()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">close</title><path fill="none" stroke="currentColor" stroke-dasharray="12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 12l7 7M12 12l-7 -7M12 12l-7 7M12 12l7 -7"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.4s" values="12;0"/></path></svg>
+                    </button>
+                </div>
+                <ul>
+                    <li><a href="#" id="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="buttons-container">
+                    <button class="signup-bttn">Sign Up</button>
+                    <button class="signin-bttn">Sign In</button>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero-section">
+            <img src="/Assets/Layer_x0020_1.png">
+            
+            <div class="hero-details">
+                <h2>Helping You Find <br>Your Dream Home.</h2>
+                <p>Dream Home is here to help you find the best <br>home for you, whether for sale or for rent, from trusted <br>sources.</p>
+                <div>
+                    <button class="find-home-button"><span id="button-text">Find a Home!</span></button>
+                    <button>></button>
+                </div>
+            </div>
+            
+            <img src="/Assets/Group 7.png" alt="An image of a house" id="hero-house-img">
+        </section>
+
+        <section class="services-section" id="services">
+            <div>
+                <div class="text-container">
+                    <h2>Our Services</h2>
+                    <p>Turning your dream home into a reality</p>
+                </div>
+                <div class="service">
+                    <img src="/Assets/house 1.png">
+                    <p class="service-title">New Property</p>
+                    <p class="about-service">The dream home is now within reach. Buy a new house with the best facilities in a comfortable environment.</p>
+                </div>
+                <div class="service">
+                    <img src="/Assets/assets 1.png">
+                    <p class="service-title">Rent a Home</p>
+                    <p class="about-service">Beautiful homes for you and your family, the best choice for your ideal place to live.</p>
+                </div>
+                <div class="service">
+                    <img src="/Assets/town 1.png">
+                    <p class="service-title">Buy a Home</p>
+                    <p class="about-service">Buy a home with the best prices and guranteed quality from trusted sources.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="find-dream-home-section">
+            <div>
+                <div class="text-container">
+                    <h2>Find Your Dream Home</h2>
+                    <p>You can now save yourself all the stress, time, and hidden costs — with hundreds of homes waiting for you</p>
+                </div>
+                <div class="form-container">
+                    <div class="tabs-container">
+                        <button class="tab active" id="active">Buy</button>
+                        <button class="tab">Rent</button>
+                        <button class="tab">New Property</button>
+                    </div>
+                    <form>
+                        <div class="home-type dropdown-field" id="typeDropdown" onclick="toggleDropdown('typeDropdown')">
+                            <div class="drop-down-trigger">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16"><title xmlns="">house-outline</title><path fill="none" stroke="currentColor" stroke-linejoin="round" d="m1 7l7-4.5L15 7m-1.5-1v7.5h-11V6m4 3.5h3v4h-3z"/></svg>
+                                <p id="typeLabel">Home Type</p>
+                                <p>></p>
+                            </div>
+                            <div class="dropdown-menu">
+                                <div class="menu-label">Residential</div>
+                                <div class="menu-item" onclick="selectType('typeDropdown', 'typeLabel', this)">
+                                    <i class="fa-solid fa-house"></i> Single Family Home
+                                </div>
+                                <div class="menu-item" onclick="selectType('typeDropdown', 'typeLabel', this)">
+                                    <i class="fa-solid fa-building"></i> Apartment / Condo
+                                </div>
+                                <div class="menu-item" onclick="selectType('typeDropdown', 'typeLabel', this)">
+                                    <i class="fa-solid fa-layer-group"></i> Townhouse
+                                </div>
+                                <div class="menu-item">
+                                    <i class="fa-solid fa-home" onclick="selectType('typeDropdown', 'typeLabel', this)"></i> Villa
+                                </div>
+
+                                <hr>
+                                <div class="menu-label">Commercial</div>
+                                <div class="menu-item" onclick="selectType('typeDropdown', 'typeLabel', this)">
+                                    <i class="fa-solid fa-store"></i> Shop / Office
+                                </div>
+                                <div class="menu-item" onclick="selectType('typeDropdown', 'typeLabel', this)">
+                                    <i class="fa-solid fa-warehouse"></i> Warehouse
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-range dropdown-field" id="priceDropdown" onclick="toggleDropdown('priceDropdown')">
+                            <div class="drop-down-trigger">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">money</title><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6.5 15H6m12-6h-.5M3 6.5c7 2 11-2 18 0v11c-7-2-11 2-18 0zm8.47 3.106l.098-.02a2.451 2.451 0 0 1 .961 4.808l-.097.02a2.452 2.452 0 0 1-.961-4.808Z"/></svg>
+                                <p id="priceLabel">Price Range</p>
+                                <p>></p>
+                            </div>
+                            <div class="dropdown-menu">
+                                <div class="menu-label">Select a range</div>
+                                <div class="menu-item" onclick="selectType('priceDropdown', 'priceLabel', this)">
+                                    <i class="fa-solid fa-circle-dollar-to-slot"></i> Under $50,000
+                                </div>
+                                <div class="menu-item" onclick="selectType('priceDropdown', 'priceLabel', this)">
+                                    <i class="fa-solid fa-circle-dollar-to-slot"></i> $50,000 – $100,000
+                                </div>
+                                <div class="menu-item" onclick="selectType('priceDropdown', 'priceLabel', this)">
+                                    <i class="fa-solid fa-circle-dollar-to-slot"></i> $100,000 – $250,000
+                                </div>
+                                <div class="menu-item" onclick="selectType('priceDropdown', 'priceLabel', this)">
+                                    <i class="fa-solid fa-circle-dollar-to-slot"></i> $250,000 – $500,000
+                                </div>
+                                <div class="menu-item" onclick="selectType('priceDropdown', 'priceLabel', this)">
+                                    <i class="fa-solid fa-circle-dollar-to-slot"></i> $500,000 – $1,000,000
+                                </div>
+                                <div class="menu-item" onclick="selectType('priceDropdown', 'priceLabel', this)">
+                                    <i class="fa-solid fa-gem"></i> Above $1,000,000
+                                </div>
+                            </div> 
+                        </div>
+                        <div class="search-box-container">
+                            <input type="text" placeholder="Search by location, ID, or Property">
+                        </div>
+                        <button>Search</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="recommendations-section" id="features">
+            <div class="text-container">
+                <h2>Home Recommedations For You</h2>
+            </div>
+            <div class="house-card">
+                <img src="Assets/Mask Group (3).png" alt="Image of a house">
+                <div class="house-details">
+                    <div class="price-container">
+                        <p class="price">&dollar;11,579.99</p>
+                    </div>
+                    <div class="details-wrapper">
+                        <p class="name">JI.Soekarno Hatta No.1</p>
+                        <p class="type">For Rent</p>
+                        <div class="features-container">
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1.6em" height="1em" viewBox="0 0 2048 1280"><title xmlns="">bed</title><path fill="currentColor" d="M256 768h1728q26 0 45 19t19 45v448h-256v-256H256v256H0V64q0-26 19-45T64 0h128q26 0 45 19t19 45zm576-320q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181m1216 256v-64q0-159-112.5-271.5T1664 256H960q-26 0-45 19t-19 45v384z"/></svg>
+                                    6
+                                </p>
+                                <p>Bedrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="-2 -2 24 24"><title xmlns="">bathtub</title><path fill="currentColor" d="M8.487 2.04A3 3 0 0 1 11 5v2H5V5c0-1.039.528-1.955 1.33-2.493A2 2 0 0 0 3 4v6h16a1 1 0 0 1 0 2v1a6 6 0 0 1-4 5.659V19a1 1 0 0 1-2 0H7a1 1 0 0 1-2 0v-.341A6 6 0 0 1 1 13v-1a1 1 0 0 1 0-2V4a4 4 0 0 1 7.487-1.96M17 12H3v1a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4zM8 4a1 1 0 0 0-1 1h2a1 1 0 0 0-1-1"/></svg>
+                                    7
+                                </p>
+                                <p>Bathrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">land-plots-marker</title><path fill="currentColor" d="M4 2h16c1.1 0 2 .9 2 2v6H10v10h4.55q.27.45.54.84c.29.43.57.82.83 1.16H4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2m4 2H4v10h4zM4 16v4h4v-4zm6-8h10V4H10zm8.5 14s-.58-.65-1.27-1.59c-.09-.13-.19-.27-.29-.41C16 18.66 15 16.89 15 15.5c0-1.9 1.6-3.5 3.5-3.5c.53 0 1.04.13 1.5.35c1.17.57 2 1.78 2 3.15c0 1.54-1.23 3.54-2.23 4.91c-.69.94-1.27 1.59-1.27 1.59m-1.2-6.4c0 .6.5 1.2 1.2 1.2s1.3-.6 1.2-1.2c0-.6-.6-1.2-1.2-1.2s-1.2.5-1.2 1.2"/></svg>
+                                    500m sq.
+                                </p>
+                                <p>Property Area</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="house-card">
+                <img src="Assets/Mask Group (2).png" alt="Image of a house">
+                <div class="house-details">
+                    <div class="price-container">
+                        <p class="price">&dollar;120,580.00</p>
+                    </div>
+                    <div class="details-wrapper">
+                        <p class="name">JI.Soekarno Hatta No.2</p>
+                        <p class="type">Buy</p>
+                        <div class="features-container">
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1.6em" height="1em" viewBox="0 0 2048 1280"><title xmlns="">bed</title><path fill="currentColor" d="M256 768h1728q26 0 45 19t19 45v448h-256v-256H256v256H0V64q0-26 19-45T64 0h128q26 0 45 19t19 45zm576-320q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181m1216 256v-64q0-159-112.5-271.5T1664 256H960q-26 0-45 19t-19 45v384z"/></svg>
+                                    5
+                                </p>
+                                <p>Bedrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="-2 -2 24 24"><title xmlns="">bathtub</title><path fill="currentColor" d="M8.487 2.04A3 3 0 0 1 11 5v2H5V5c0-1.039.528-1.955 1.33-2.493A2 2 0 0 0 3 4v6h16a1 1 0 0 1 0 2v1a6 6 0 0 1-4 5.659V19a1 1 0 0 1-2 0H7a1 1 0 0 1-2 0v-.341A6 6 0 0 1 1 13v-1a1 1 0 0 1 0-2V4a4 4 0 0 1 7.487-1.96M17 12H3v1a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4zM8 4a1 1 0 0 0-1 1h2a1 1 0 0 0-1-1"/></svg>
+                                    7
+                                </p>
+                                <p>Bathrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">land-plots-marker</title><path fill="currentColor" d="M4 2h16c1.1 0 2 .9 2 2v6H10v10h4.55q.27.45.54.84c.29.43.57.82.83 1.16H4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2m4 2H4v10h4zM4 16v4h4v-4zm6-8h10V4H10zm8.5 14s-.58-.65-1.27-1.59c-.09-.13-.19-.27-.29-.41C16 18.66 15 16.89 15 15.5c0-1.9 1.6-3.5 3.5-3.5c.53 0 1.04.13 1.5.35c1.17.57 2 1.78 2 3.15c0 1.54-1.23 3.54-2.23 4.91c-.69.94-1.27 1.59-1.27 1.59m-1.2-6.4c0 .6.5 1.2 1.2 1.2s1.3-.6 1.2-1.2c0-.6-.6-1.2-1.2-1.2s-1.2.5-1.2 1.2"/></svg>
+                                    400m sq.
+                                </p>
+                                <p>Property Area</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="house-card">
+                <img src="Assets/Mask Group.png" alt="Image of a house">
+                <div class="house-details">
+                    <div class="price-container">
+                        <p class="price">&dollar;12,799.99</p>
+                    </div>
+                    <div class="details-wrapper">
+                        <p class="name">JI.Soekarno Hatta No.3</p>
+                        <p class="type">For Rent</p>
+                        <div class="features-container">
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1.6em" height="1em" viewBox="0 0 2048 1280"><title xmlns="">bed</title><path fill="currentColor" d="M256 768h1728q26 0 45 19t19 45v448h-256v-256H256v256H0V64q0-26 19-45T64 0h128q26 0 45 19t19 45zm576-320q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181m1216 256v-64q0-159-112.5-271.5T1664 256H960q-26 0-45 19t-19 45v384z"/></svg>
+                                    4
+                                </p>
+                                <p>Bedrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="-2 -2 24 24"><title xmlns="">bathtub</title><path fill="currentColor" d="M8.487 2.04A3 3 0 0 1 11 5v2H5V5c0-1.039.528-1.955 1.33-2.493A2 2 0 0 0 3 4v6h16a1 1 0 0 1 0 2v1a6 6 0 0 1-4 5.659V19a1 1 0 0 1-2 0H7a1 1 0 0 1-2 0v-.341A6 6 0 0 1 1 13v-1a1 1 0 0 1 0-2V4a4 4 0 0 1 7.487-1.96M17 12H3v1a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4zM8 4a1 1 0 0 0-1 1h2a1 1 0 0 0-1-1"/></svg>
+                                    5
+                                </p>
+                                <p>Bathrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">land-plots-marker</title><path fill="currentColor" d="M4 2h16c1.1 0 2 .9 2 2v6H10v10h4.55q.27.45.54.84c.29.43.57.82.83 1.16H4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2m4 2H4v10h4zM4 16v4h4v-4zm6-8h10V4H10zm8.5 14s-.58-.65-1.27-1.59c-.09-.13-.19-.27-.29-.41C16 18.66 15 16.89 15 15.5c0-1.9 1.6-3.5 3.5-3.5c.53 0 1.04.13 1.5.35c1.17.57 2 1.78 2 3.15c0 1.54-1.23 3.54-2.23 4.91c-.69.94-1.27 1.59-1.27 1.59m-1.2-6.4c0 .6.5 1.2 1.2 1.2s1.3-.6 1.2-1.2c0-.6-.6-1.2-1.2-1.2s-1.2.5-1.2 1.2"/></svg>
+                                    420m sq.
+                                </p>
+                                <p>Property Area</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="house-card">
+                <img src="Assets/Mask Group (1).png" alt="Image of a house">
+                <div class="house-details">
+                    <div class="price-container">
+                        <p class="price">&dollar;8,999.99</p>
+                    </div>
+                    <div class="details-wrapper">
+                        <p class="name">JI.Soekarno Hatta No.4</p>
+                        <p class="type">For Rent</p>
+                        <div class="features-container">
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1.6em" height="1em" viewBox="0 0 2048 1280"><title xmlns="">bed</title><path fill="currentColor" d="M256 768h1728q26 0 45 19t19 45v448h-256v-256H256v256H0V64q0-26 19-45T64 0h128q26 0 45 19t19 45zm576-320q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181m1216 256v-64q0-159-112.5-271.5T1664 256H960q-26 0-45 19t-19 45v384z"/></svg>
+                                    2
+                                </p>
+                                <p>Bedrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="-2 -2 24 24"><title xmlns="">bathtub</title><path fill="currentColor" d="M8.487 2.04A3 3 0 0 1 11 5v2H5V5c0-1.039.528-1.955 1.33-2.493A2 2 0 0 0 3 4v6h16a1 1 0 0 1 0 2v1a6 6 0 0 1-4 5.659V19a1 1 0 0 1-2 0H7a1 1 0 0 1-2 0v-.341A6 6 0 0 1 1 13v-1a1 1 0 0 1 0-2V4a4 4 0 0 1 7.487-1.96M17 12H3v1a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4zM8 4a1 1 0 0 0-1 1h2a1 1 0 0 0-1-1"/></svg>
+                                    3
+                                </p>
+                                <p>Bathrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">land-plots-marker</title><path fill="currentColor" d="M4 2h16c1.1 0 2 .9 2 2v6H10v10h4.55q.27.45.54.84c.29.43.57.82.83 1.16H4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2m4 2H4v10h4zM4 16v4h4v-4zm6-8h10V4H10zm8.5 14s-.58-.65-1.27-1.59c-.09-.13-.19-.27-.29-.41C16 18.66 15 16.89 15 15.5c0-1.9 1.6-3.5 3.5-3.5c.53 0 1.04.13 1.5.35c1.17.57 2 1.78 2 3.15c0 1.54-1.23 3.54-2.23 4.91c-.69.94-1.27 1.59-1.27 1.59m-1.2-6.4c0 .6.5 1.2 1.2 1.2s1.3-.6 1.2-1.2c0-.6-.6-1.2-1.2-1.2s-1.2.5-1.2 1.2"/></svg>
+                                    350m sq.
+                                </p>
+                                <p>Property Area</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="house-card">
+                <img src="Assets/Mask Group (4).png" alt="Image of a house">
+                <div class="house-details">
+                    <div class="price-container">
+                        <p class="price">&dollar;149,999.99</p>
+                    </div>
+                    <div class="details-wrapper">
+                        <p class="name">JI.Soekarno Hatta No.5</p>
+                        <p class="type">Buy</p>
+                        <div class="features-container">
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1.6em" height="1em" viewBox="0 0 2048 1280"><title xmlns="">bed</title><path fill="currentColor" d="M256 768h1728q26 0 45 19t19 45v448h-256v-256H256v256H0V64q0-26 19-45T64 0h128q26 0 45 19t19 45zm576-320q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181m1216 256v-64q0-159-112.5-271.5T1664 256H960q-26 0-45 19t-19 45v384z"/></svg>
+                                    6
+                                </p>
+                                <p>Bedrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="-2 -2 24 24"><title xmlns="">bathtub</title><path fill="currentColor" d="M8.487 2.04A3 3 0 0 1 11 5v2H5V5c0-1.039.528-1.955 1.33-2.493A2 2 0 0 0 3 4v6h16a1 1 0 0 1 0 2v1a6 6 0 0 1-4 5.659V19a1 1 0 0 1-2 0H7a1 1 0 0 1-2 0v-.341A6 6 0 0 1 1 13v-1a1 1 0 0 1 0-2V4a4 4 0 0 1 7.487-1.96M17 12H3v1a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4zM8 4a1 1 0 0 0-1 1h2a1 1 0 0 0-1-1"/></svg>
+                                    6
+                                </p>
+                                <p>Bathrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">land-plots-marker</title><path fill="currentColor" d="M4 2h16c1.1 0 2 .9 2 2v6H10v10h4.55q.27.45.54.84c.29.43.57.82.83 1.16H4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2m4 2H4v10h4zM4 16v4h4v-4zm6-8h10V4H10zm8.5 14s-.58-.65-1.27-1.59c-.09-.13-.19-.27-.29-.41C16 18.66 15 16.89 15 15.5c0-1.9 1.6-3.5 3.5-3.5c.53 0 1.04.13 1.5.35c1.17.57 2 1.78 2 3.15c0 1.54-1.23 3.54-2.23 4.91c-.69.94-1.27 1.59-1.27 1.59m-1.2-6.4c0 .6.5 1.2 1.2 1.2s1.3-.6 1.2-1.2c0-.6-.6-1.2-1.2-1.2s-1.2.5-1.2 1.2"/></svg>
+                                    380m sq.
+                                </p>
+                                <p>Property Area</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="house-card">
+                <img src="Assets/Mask Group (5).png" alt="Image of a house">
+                <div class="house-details">
+                    <div class="price-container">
+                        <p class="price">&dollar;249,999.99</p>
+                    </div>
+                    <div class="details-wrapper">
+                        <p class="name">JI.Soekarno Hatta No.6</p>
+                        <p class="type">Buy</p>
+                        <div class="features-container">
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1.6em" height="1em" viewBox="0 0 2048 1280"><title xmlns="">bed</title><path fill="currentColor" d="M256 768h1728q26 0 45 19t19 45v448h-256v-256H256v256H0V64q0-26 19-45T64 0h128q26 0 45 19t19 45zm576-320q0-106-75-181t-181-75t-181 75t-75 181t75 181t181 75t181-75t75-181m1216 256v-64q0-159-112.5-271.5T1664 256H960q-26 0-45 19t-19 45v384z"/></svg>
+                                    5
+                                </p>
+                                <p>Bedrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="-2 -2 24 24"><title xmlns="">bathtub</title><path fill="currentColor" d="M8.487 2.04A3 3 0 0 1 11 5v2H5V5c0-1.039.528-1.955 1.33-2.493A2 2 0 0 0 3 4v6h16a1 1 0 0 1 0 2v1a6 6 0 0 1-4 5.659V19a1 1 0 0 1-2 0H7a1 1 0 0 1-2 0v-.341A6 6 0 0 1 1 13v-1a1 1 0 0 1 0-2V4a4 4 0 0 1 7.487-1.96M17 12H3v1a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4zM8 4a1 1 0 0 0-1 1h2a1 1 0 0 0-1-1"/></svg>
+                                    6
+                                </p>
+                                <p>Bathrooms</p>
+                            </div>
+                            <div class="feature">
+                                <p>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">land-plots-marker</title><path fill="currentColor" d="M4 2h16c1.1 0 2 .9 2 2v6H10v10h4.55q.27.45.54.84c.29.43.57.82.83 1.16H4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2m4 2H4v10h4zM4 16v4h4v-4zm6-8h10V4H10zm8.5 14s-.58-.65-1.27-1.59c-.09-.13-.19-.27-.29-.41C16 18.66 15 16.89 15 15.5c0-1.9 1.6-3.5 3.5-3.5c.53 0 1.04.13 1.5.35c1.17.57 2 1.78 2 3.15c0 1.54-1.23 3.54-2.23 4.91c-.69.94-1.27 1.59-1.27 1.59m-1.2-6.4c0 .6.5 1.2 1.2 1.2s1.3-.6 1.2-1.2c0-.6-.6-1.2-1.2-1.2s-1.2.5-1.2 1.2"/></svg>
+                                    400m sq.
+                                </p>
+                                <p>Property Area</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="house-features-section">
+            <div class="house-features-header">
+                <h2>House Features</h2>
+                <button>See All <span>></span></button>
+            </div>
+
+            <!-- Slider main container -->
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                    <!-- Slides -->
+                    <div class="swiper-slide">
+                        <img src="Assets/image 13.png" alt="An image of a modern room">
+                        <div class="room-details-container">
+                            <div class="room-details">
+                                <p>Bedroom</p>
+                                <p class="about-room">Minimalist House Type-A2</p>
+                                <p class="price">&dollar;11,579.99</p>
+                            </div>
+                            <button>View House</button>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="Assets/image 16.png" alt="An image of a modern living room">
+                        <div class="room-details-container">
+                            <div class="room-details">
+                                <p>Living Room</p>
+                                <p class="about-room">Modern Living Room</p>
+                                <p class="price">&dollar;120,580.00</p>
+                            </div>
+                            <button>View House</button>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="Assets/image 17.png" alt="An image of a modern bedroom">
+                        <div class="room-details-container">
+                            <div class="room-details">
+                                <p>Bedroom</p>
+                                <p class="about-room">Minimalist House Type-A1</p>
+                                <p class="price">&dollar;8,999.99</p>
+                            </div>
+                            <button>View House</button>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="Assets/image 18.png" alt="An image of a modern kitchen">
+                        <div class="room-details-container">
+                            <div class="room-details">
+                                <p>Kitchen</p>
+                                <p class="about-room">Ultra modern kitchen well equipped</p>
+                                <p class="price">&dollar;249,999.99</p>
+                            </div>
+                            <button>View House</button>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="Assets/image 20.png" alt="An image of a modern living room">
+                        <div class="room-details-container">
+                            <div class="room-details">
+                                <p>Living Room</p>
+                                <p class="about-room">Minimalist House Type-A3</p>
+                                <p class="price">&dollar;149,999.99</p>
+                            </div>
+                            <button>View House</button>
+                        </div>
+                    </div>
+                
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </section>
+
+        <section class="contact-us-section" id="contact">
+            <div class="contact-us-section__text-container">
+                <div>
+                    <p>Need a Consultation...?</p>
+                    <p>Please contact us</p>
+                    <p>We are Ready to Help</p>
+                </div>
+                <div class="contact-details-container">
+                    <p>Contact</p>
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 20 20"><title xmlns="">location</title><path fill="currentColor" d="M19.367 18.102L18 14h-1.5l.833 4H2.667l.833-4H2L.632 18.102C.285 19.146.9 20 2 20h16c1.1 0 1.715-.854 1.367-1.898M15 5A5 5 0 1 0 5 5c0 4.775 5 10 5 10s5-5.225 5-10m-7.7.06A2.7 2.7 0 0 1 10 2.361a2.699 2.699 0 1 1 0 5.399a2.7 2.7 0 0 1-2.7-2.7"/></svg>
+                        <p>JI. Pelajar Perjuang 123 Majalaya Bandung <br>Indonesia</p>
+                    </div>
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 32 32"><title xmlns="">telephone</title><g fill="currentColor"><path d="m29.631 12.63l.33 1.47c.05.223.05.444.008.652q.03.12.031.248a1 1 0 0 1-1 1h-2.255l-1.483-1.977v-.002A2.54 2.54 0 0 0 23.22 13H23v-1.69c0-.722-.588-1.31-1.31-1.31h-1.38c-.722 0-1.31.588-1.31 1.31v1.68h-6v-1.68c0-.722-.588-1.31-1.31-1.31h-1.38C9.588 10 9 10.588 9 11.31V13h-.22c-.808 0-1.563.381-2.05 1.03L5.254 16H3a1 1 0 0 1-.969-1.248a1.5 1.5 0 0 1 .008-.652l.32-1.47A7.2 7.2 0 0 1 9.379 7h13.242a7.18 7.18 0 0 1 7.01 5.63"/><path d="m24.46 14.62l3.66 4.88A9.37 9.37 0 0 1 30 25.13v3.31c0 .86-.7 1.56-1.56 1.56H3.56C2.7 30 2 29.3 2 28.44v-3.31c0-2.03.66-4.01 1.88-5.63l3.65-4.87c.3-.4.76-.63 1.25-.63h.91c.17 0 .31-.14.31-.31v-2.38c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31v2.38c0 .17.14.31.31.31h7.38c.17 0 .31-.14.31-.31v-2.38c0-.17.14-.31.31-.31h1.38c.17 0 .31.14.31.31v2.38c0 .17.14.31.31.31h.91c.49 0 .95.23 1.24.62M13.698 19c.17 0 .311-.14.301-.312v-1.376a.313.313 0 0 0-.311-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312zm3 0a.3.3 0 0 0 .302-.312v-1.376a.314.314 0 0 0-.312-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312zm1.624 0h1.376a.3.3 0 0 0 .302-.312v-1.376a.314.314 0 0 0-.312-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312m-4.624 3c.17 0 .311-.14.301-.312v-1.376a.313.313 0 0 0-.311-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312zm1.624 0h1.376a.3.3 0 0 0 .302-.312v-1.376a.314.314 0 0 0-.312-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312m4.376 0a.3.3 0 0 0 .302-.312v-1.376a.314.314 0 0 0-.312-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312zm-7.376 3h1.376c.17 0 .311-.14.301-.312v-1.376a.313.313 0 0 0-.311-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312m4.376 0a.3.3 0 0 0 .302-.312v-1.376a.314.314 0 0 0-.312-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312zm1.624 0h1.376a.3.3 0 0 0 .302-.312v-1.376a.314.314 0 0 0-.312-.312h-1.376a.313.313 0 0 0-.312.312v1.376c0 .171.14.312.322.312"/></g></svg>
+                        <p>022-6545-2041</p>
+                    </div>
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">round-email</title><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m-.4 4.25l-7.07 4.42c-.32.2-.74.2-1.06 0L4.4 8.25a.85.85 0 1 1 .9-1.44L12 11l6.7-4.19a.85.85 0 1 1 .9 1.44"/></svg>
+                        <p>ryanmacaulay3@gmail.com</p>
+                    </div>
+                </div>
+                <div class="socials-container">
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">round-facebook</title><path fill="currentColor" d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95"/></svg>
+                    </a>
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">instagram</title><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3"/></svg>
+                    </a>
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">x-solid</title><path fill="currentColor" d="M13.795 10.533L20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22zm-2.38 2.95L9.97 11.464L4.36 3.627h2.31l4.528 6.317l1.443 2.02l6.018 8.409h-2.31z"/></svg>
+                    </a>
+                    <p>Rumahimpian</p>
+                </div>
+            </div>
+
+            <div class="contact-us-section__form-container">
+                <form>
+                    <p>Any Questions...?</p>
+                    <input type="email" placeholder="Enter your email here">
+                    <input type="text" placeholder="Your questions">
+                    <button>Send</button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="company-details-container">
+                <img src="/Assets/Group 1.png">
+                <p class="company-name">Dream Homes</p>
+            </div>
+            <div class="attributes-container">
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><title xmlns="">ai-search-02</title><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="m16 16.5l4 4m-2-9a7 7 0 1 1-7-7"/><path d="m15.5 3.5l.258.697c.338.914.507 1.371.84 1.704c.334.334.791.503 1.705.841L19 7l-.697.258c-.914.338-1.371.507-1.704.84c-.334.334-.503.791-.841 1.705l-.258.697l-.258-.697c-.338-.914-.507-1.371-.84-1.704c-.334-.334-.791-.503-1.705-.841L12 7l.697-.258c.914-.338 1.371-.507 1.704-.84c.334-.334.503-.791.841-1.705z"/></g></svg>
+                    <p>Transparency</p>
+                </div>
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16"><title xmlns="">workspace-trusted</title><path fill="currentColor" d="M13.4 3c-1.837 0-3.486-.333-4.974-1.824a.6.6 0 0 0-.848 0C6.086 2.667 4.436 3 2.601 3a.6.6 0 0 0-.6.6v3.602c0 3.862 1.97 6.487 5.81 7.768a.6.6 0 0 0 .38 0c3.841-1.28 5.81-3.906 5.81-7.768V3.6c0-.331-.27-.6-.601-.6M13 7.201c0 3.396-1.636 5.614-5 6.776c-3.364-1.162-5-3.38-5-6.776V3.995c1.579-.039 3.352-.349 5.001-1.843C9.647 3.645 11.421 3.955 13 3.995zM7.499 8.793l2.646-2.646a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708z"/></svg>
+                    <p>Credibility</p>
+                </div>
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1.25em" height="1em" viewBox="0 0 640 512"><title xmlns="">handshake</title><path fill="currentColor" d="m272.2 64.6l-51.1 51.1c-15.3 4.2-29.5 11.9-41.5 22.5L153 161.9c-10.2 9.1-23.5 14.1-37.2 14.1H96v128c20.4.6 39.8 8.9 54.3 23.4l35.6 35.6l7 7l27 27c6.2 6.2 16.4 6.2 22.6 0c1.7-1.7 3-3.7 3.7-5.8c2.8-7.7 9.3-13.5 17.3-15.3s16.4.6 22.2 6.5l10.8 10.6c11.6 11.6 30.4 11.6 41.9 0c5.4-5.4 8.3-12.3 8.6-19.4c.4-8.8 5.6-16.6 13.6-20.4s17.3-3 24.4 2.1c9.4 6.7 22.5 5.8 30.9-2.6c9.4-9.4 9.4-24.6 0-33.9L340.1 243l-35.8 33c-27.3 25.2-69.2 25.6-97 .9c-31.7-28.2-32.4-77.4-1.6-106.5l70.1-66.2C303.2 78.4 339.4 64 377.1 64c36.1 0 71 13.3 97.9 37.2l30.1 26.8H624c8.8 0 16 7.2 16 16v208c0 17.7-14.3 32-32 32h-32c-11.8 0-22.2-6.4-27.7-16h-84.9c-3.4 6.7-7.9 13.1-13.5 18.7c-17.1 17.1-40.8 23.8-63 20.1c-3.6 7.3-8.5 14.1-14.6 20.2c-27.3 27.3-70 30-100.4 8.1c-25.1 20.8-62.5 19.5-86-4.1L159 404l-7-7l-35.6-35.6c-5.5-5.5-12.7-8.7-20.4-9.3c0 17.6-14.4 31.9-32 31.9H32c-17.7 0-32-14.3-32-32V144c0-8.8 7.2-16 16-16h99.8c2 0 3.9-.7 5.3-2l26.5-23.6C175.5 77.7 211.4 64 248.7 64H259c4.4 0 8.9.2 13.2.6M544 320V176h-48c-5.9 0-11.6-2.2-15.9-6.1l-36.9-32.8C425 120.9 401.5 112 377.1 112c-25.4 0-49.8 9.7-68.3 27.1l-70.1 66.2c-10.3 9.8-10.1 26.3.5 35.7c9.3 8.3 23.4 8.1 32.5-.3l71.9-66.4c9.7-9 24.9-8.4 33.9 1.4s8.4 24.9-1.4 33.9l-.8.8l74.4 74.4c10 10 16.5 22.3 19.4 35.1h74.8zM64 336a16 16 0 1 0-32 0a16 16 0 1 0 32 0m528 16a16 16 0 1 0 0-32a16 16 0 1 0 0 32"/></svg>
+                    <p>Reliability</p>
+                </div>
+            </div>
+            <p class="copyright-text">
+                &copy; 2026 Dream Homes. All Rights Reserved.
+            </p>
+            <p class="creator-tag">Made with 💖 by Mac Ty</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
