@@ -498,7 +498,7 @@ a#active {
 .find-dream-home-section {
     height: 100vh;
     width: 100%;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url("/Assets/green-interior-modern-interior-living-room-style-with-soft-sofa-green-wall-3d-rendering\ 1.png");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2)), url("../Assets/green-interior-modern-interior-living-room-style-with-soft-sofa-green-wall-3d-rendering\ 1.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -639,7 +639,7 @@ a#active {
     flex: 1;
     white-space: nowrap;
     color: #555;
-    font-size: clamp(0.7rem, 2vw, 0.95rem);
+    font-size: clamp(0.7rem, 4vw, 0.95rem);
 }
 
 
@@ -691,6 +691,12 @@ a#active {
 
 .dropdown-field.open .dropdown-menu {
     display: flex;
+}
+
+
+.dropdown-field.open .drop-down-trigger > p:last-child {
+    animation: none;
+    transform: rotate(270deg);
 }
 
 
@@ -747,8 +753,6 @@ a#active {
     border-top: 1px solid #f0f0f0;
     margin: 4px 0;
 }
-
-
 
 
 .search-box-container input {
@@ -1052,7 +1056,7 @@ a#active {
 .contact-us-section {
     width: 100%;
     height: 100vh;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url("/Assets/image\ 20.png");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3)), url("../Assets/image\ 20.png");
     background-repeat: no-repeat;
     background-attachment: fixed;
     object-fit: cover;

@@ -56,7 +56,14 @@
     .form-container form > * {
         padding-block: 8px;
         border-right: none;
+        border-top: 3.5px solid white;
         width: 100%;
+    }
+
+    .search-box-container input {
+        border-bottom: 3.5px solid white;
+        padding: 8px 18px;
+        text-align: center;
     }
 
     .form-container form > button:last-child {
