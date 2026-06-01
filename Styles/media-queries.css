@@ -33,10 +33,6 @@
         grid-template-columns: repeat(1, 1fr);
     }
 
-    .recommendations-section {
-        grid-template-columns: 1fr;
-    }
-
     .form-container form {
         flex-direction: column;
         padding: 20px;
@@ -68,6 +64,10 @@
 
     .form-container form > button:last-child {
         border-radius: 10px;
+    }
+
+    .recommendations-section {
+        grid-template-columns: 1fr;
     }
 
     .contact-us-section {
